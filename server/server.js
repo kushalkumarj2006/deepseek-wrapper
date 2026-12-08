@@ -1,5 +1,5 @@
 'use strict';
-require('dotenv').config();
+require('dotenv').config({ path: require('path').join(__dirname, '.env') });
 
 const express     = require('express');
 const compression = require('compression');
@@ -58,6 +58,10 @@ app.use(compression({
 }));
 
 app.get('/health', (_, res) => res.send('ok'));
+
+const FRONTEND = path.join(__dirname, '..', 'public', 'index.html');
+app.get('/', (_, res) => res.sendFile(FRONTEND));
+app.get('/index.html', (_, res) => res.sendFile(FRONTEND));
 
 const upload = multer({
   storage: multer.memoryStorage(),

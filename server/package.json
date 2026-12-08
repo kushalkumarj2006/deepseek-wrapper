@@ -2,6 +2,12 @@
   "name": "deepseek-wrapper",
   "version": "1.0.0",
   "private": true,
+  "description": "Self-hosted web client and API proxy for DeepSeek chat",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kushalkumarj2006/deepseek-wrapper.git"
+  },
   "type": "commonjs",
   "main": "server.js",
   "engines": {
